@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>בורסה מאפס</title>
+<meta name="description" content="קורס בעברית ללימוד מסחר בבורסה: מתחילים, בינוניים ומתקדמים, עם מילון מונחים, השוואת ברוקרים ומחשבונים.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@600;700;800&family=Heebo:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#home">
+      <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#e6f5c8"/><path d="M8 9v14M8 12h0" stroke="#00463c" stroke-width="2"/><rect x="6" y="13" width="4" height="7" fill="#00463c"/><path d="M16 6v18" stroke="#00463c" stroke-width="2"/><rect x="14" y="9" width="4" height="9" fill="#00463c"/><path d="M24 10v14" stroke="#c63d2f" stroke-width="2"/><rect x="22" y="14" width="4" height="7" fill="#c63d2f"/></svg>
+      <span>בורסה מאפס<small>ממתחיל ועד מומחה</small></span>
+    </a>
+    <nav class="nav" aria-label="ניווט ראשי">
+      <a href="#beginner" data-n="beginner">מתחילים</a>
+      <a href="#intermediate" data-n="intermediate">בינוניים</a>
+      <a href="#advanced" data-n="advanced">מתקדמים</a>
+      <a href="#glossary" data-n="glossary">מושגים</a>
+      <a href="#brokers" data-n="brokers">איפה מתחילים</a>
+      <a href="#tools" data-n="tools">מחשבונים</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <section class="hero"><div class="wrap">
+    <div>
+      <h1>לומדים לקנות ולמכור מניות, צעד אחר צעד</h1>
+      <p class="lead">קורס בעברית שמתחיל ממה זו מניה ומגיע עד ניתוח טכני, אופציות וניהול סיכונים. 18 שיעורים, בוחן קצר בסוף כל שיעור, מילון מושגים, השוואת אפשרויות לפתיחת חשבון ומחשבונים.</p>
+      <div class="btns"><a class="btn lime" href="#beginner">מתחילים מהשיעור הראשון</a><a class="btn ghost" href="#glossary">למילון המושגים</a></div>
+      <div class="facts"><span><b>18</b>שיעורים</span><span><b>3</b>רמות</span><span><b>80</b>מושגים</span></div>
+    </div>
+    <div class="panel" aria-label="דוגמה לגרף נרות">
+      <div class="panel-h"><span><b>קרן סל על ת״א-125</b> · גרף יומי</span><span class="chg" id="hchg">+0.0%</span></div>
+      <div class="fig"><svg id="hsvg" role="img" aria-label="גרף נרות יפניים עם ממוצע נע ונפח מסחר"></svg></div>
+      <div class="ticket">
+        <div class="bid">ביקוש (Bid)<b id="tb">—</b></div>
+        <div class="ask">היצע (Ask)<b id="ta">—</b></div>
+        <div>מרווח<b id="ts">—</b></div>
+        <div>מחזור (אלפי ₪)<b id="tv">—</b></div>
+      </div>
+      <div class="note-s">נתונים להמחשה בלבד, המחירים באגורות כמו במסך המסחר של הבורסה בתל אביב.</div>
+    </div>
+  </div></section>
+</main>
+
+<footer class="foot"><div class="wrap">
+  <p>התוכן באתר נועד ללימוד בלבד ואינו ייעוץ השקעות, שיווק השקעות או ייעוץ מס. מסחר בניירות ערך כרוך בסיכון, כולל אובדן הקרן. שיעורי מס, עמלות ושעות מסחר משתנים: בדקו את המידע העדכני אצל הגורם הרלוונטי.</p>
+  <p><button id="reset" type="button">איפוס ההתקדמות שלי</button></p>
+</div></footer>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
