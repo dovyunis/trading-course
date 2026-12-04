@@ -2,6 +2,8 @@
 
 A static Hebrew (RTL) site that teaches stock trading from beginner to expert. No build step.
 
+**Live site:** https://bursa-meefes.pages.dev/
+
 - **מתחילים (Beginner)** — 6 lessons: what a share is, why prices move, securities types, before you start, opening an account, first buy and sell
 - **בינוניים (Intermediate)** — 6 lessons: order types, fundamental analysis, portfolio building, Israeli tax, fees, investor psychology
 - **מתקדמים (Advanced)** — 6 lessons: technical analysis, risk management and position sizing, margin and shorting, options, strategies and backtesting, trading plan and journal
@@ -21,6 +23,15 @@ python3 -m http.server 8080
 ```
 
 Then open http://localhost:8080.
+
+## Deploy (Cloudflare Pages)
+
+```bash
+mkdir -p dist && cp -R index.html css js dist/
+npx wrangler pages deploy dist --project-name bursa-meefes --branch main --force
+```
+
+`--force` keeps it on classic Cloudflare Pages (`*.pages.dev`); newer wrangler versions otherwise deploy it as a Worker.
 
 ## Project layout
 
